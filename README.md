@@ -55,7 +55,7 @@ Photos of a project, with alt text, order and the cover:
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
   V[Visitor] --> H[Firebase Hosting CDN]
   H -->|cache miss| F[Cloud Function: Angular SSR]
   F --> M[In-memory cache, 60 s]
